@@ -2,6 +2,9 @@ import http from "http";
 import { ChartJSNodeCanvas } from "chartjs-node-canvas";
 import ChartDataLabels from "chartjs-plugin-datalabels";
 
+//Nama : Lalu Oji Darmaji
+//Nim  : SI20230022
+
 const width = 400;
 const height = 200;
 
